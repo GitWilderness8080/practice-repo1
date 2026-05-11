@@ -1,6 +1,9 @@
 # practice-repo1
 Starter GH repo
 
-Hello my first readme comment.  This line created in GH space. 
+Hello I'm changing the first readme comment.  This line created in GH space. 
 
 2nd line - added via cloned localfolder. 
+
+## h2 markdown test
+This is my 2nd file change
